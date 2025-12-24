@@ -1,0 +1,126 @@
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: lato, Helvetica, sans-serif;
+  background: linear-gradient(to right, #d17608, #ec3503);
+  padding: clamp(20px, 5vw, 50px) 20px 10px;
+}
+
+.container {
+  max-inline-size: 800px;
+  margin: auto;
+  text-align: center;
+  color: #f1f1f1;
+  position: relative;
+}
+
+h1 {
+  font-family: Raleway, sans-serif;
+  font-weight: 200;
+  font-size: 4rem;
+  strong {
+    font-weight: 600;
+  }
+}
+
+h2 {
+  font-weight: 300;
+  font-size: 1.5rem;
+}
+
+p {
+  font-weight: 400;
+  margin-block: 16px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  /* perspective: 1000px; */
+}
+
+.card {
+  width: 192px;
+  height: 192px;
+  display: flex;
+  position: relative;
+  cursor: pointer;
+  border-radius: 8px;
+  /* transform-style: preserve-3d;
+  will-change: transform; */
+}
+.card:hover:not([lock=true]) {
+  scale: 1.02;
+  box-shadow: 0 0 16px 4px rgba(0, 0, 0, 0.25);
+}
+
+.card-side {
+  background: #f1f1f1;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  backface-visibility: hidden;
+  transition: transform 0.24s ease-in-out;
+  pointer-events: none;
+
+  img {
+    width: 75%;
+    height: 75%;
+    margin-top: 25px;
+    pointer-events: none;
+  }
+}
+
+.card-side.back {
+  transform: rotateY(180deg);
+}
+
+.card.visible .card-side.front {
+  transform: rotateY(180deg);
+}
+.card.visible .card-side.back {
+  transform: rotateY(0deg);
+}
+
+.card.visible.valide .card-side.back {
+  animation: shake 0.2s linear;
+  background-color: aquamarine;
+}
+
+@keyframes shake {
+  25% {
+    transform: translateX(-4px);
+  }
+  50% {
+    transform: translateX(4px);
+  }
+}
+
+.restart {
+  position: absolute;
+  inset: 0;
+  border-top-left-radius: 32px;
+  border-top-right-radius: 32px;
+  scale: 0%;
+  transition: scale 0.2s ease-in;
+  background-color: rgba(0, 0, 0, 0.9);
+  z-index: 100;
+
+  p {
+    font-size: 3rem;
+    margin-block: 8rem;
+  }
+}
+
+.restart.active {
+  scale: 100%;
+}

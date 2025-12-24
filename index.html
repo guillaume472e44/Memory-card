@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory game</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&family=Raleway:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="restart">
+        <p>appuyez sur n'importe quelle touche pour recommencer</p>
+        <p>Nombre de tentatives : <span class="try" ></span></p>
+      </div>
+      <h1>Jeu des <strong>cartes mémoires</strong></h1>
+      <h2>Tentez de gagner avec le moins d'essais possible.</h2>
+      <p>Nombre de coups: <span class="nbr_try">0</span></p>
+
+      <div class="card-container">
+        <div class="card" data-fruit="apple">
+          <div class="card-side front">
+            <img src="./ressources/question.svg" alt="question" />
+          </div>
+          <div class="card-side back">
+            <img src="./ressources/apple.svg" alt="apple" />
+          </div>
+        </div>
+        <div class="card" data-fruit="apple">
+          <div class="card-side front">
+            <img src="./ressources/question.svg" alt="question" />
+          </div>
+          <div class="card-side back">
+            <img src="./ressources/apple.svg" alt="apple" />
+          </div>
+        </div>
+
+        <div class="card" data-fruit="banana">
+          <div class="card-side front">
+            <img src="./ressources/question.svg" alt="question" />
+          </div>
+          <div class="card-side back">
+            <img src="./ressources/banana.svg" alt="banana" />
+          </div>
+        </div>
+        <div class="card" data-fruit="banana">
+          <div class="card-side front">
+            <img src="./ressources/question.svg" alt="question" />
+          </div>
+          <div class="card-side back">
+            <img src="./ressources/banana.svg" alt="banana" />
+          </div>
+        </div>
+
+        <div class="card" data-fruit="brocoli">
+          <div class="card-side front">
+            <img src="./ressources/question.svg" alt="question" />
+          </div>
+          <div class="card-side back">
+            <img src="./ressources/brocoli.svg" alt="brocoli" />
+          </div>
+        </div>
+        <div class="card" data-fruit="brocoli">
+          <div class="card-side front">
+            <img src="./ressources/question.svg" alt="question" />
+          </div>
+          <div class="card-side back">
+            <img src="./ressources/brocoli.svg" alt="brocoli" />
+          </div>
+        </div>
+
+        <div class="card" data-fruit="cherry">
+          <div class="card-side front">
+            <img src="./ressources/question.svg" alt="question" />
+          </div>
+          <div class="card-side back">
+            <img src="./ressources/cherry.svg" alt="cherry" />
+          </div>
+        </div>
+        <div class="card" data-fruit="cherry">
+          <div class="card-side front">
+            <img src="./ressources/question.svg" alt="question" />
+          </div>
+          <div class="card-side back">
+            <img src="./ressources/cherry.svg" alt="cherry" />
+          </div>
+        </div>
+
+        <div class="card" data-fruit="pepper">
+          <div class="card-side front">
+            <img src="./ressources/question.svg" alt="question" />
+          </div>
+          <div class="card-side back">
+            <img src="./ressources/pepper.svg" alt="pepper" />
+          </div>
+        </div>
+        <div class="card" data-fruit="pepper">
+          <div class="card-side front">
+            <img src="./ressources/question.svg" alt="question" />
+          </div>
+          <div class="card-side back">
+            <img src="./ressources/pepper.svg" alt="pepper" />
+          </div>
+        </div>
+
+        <div class="card" data-fruit="straw">
+          <div class="card-side front">
+            <img src="./ressources/question.svg" alt="question" />
+          </div>
+          <div class="card-side back">
+            <img src="./ressources/straw.svg" alt="straw" />
+          </div>
+        </div>
+        <div class="card" data-fruit="straw">
+          <div class="card-side front">
+            <img src="./ressources/question.svg" alt="question" />
+          </div>
+          <div class="card-side back">
+            <img src="./ressources/straw.svg" alt="straw" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
